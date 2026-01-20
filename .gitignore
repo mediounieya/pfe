@@ -1,0 +1,24 @@
+# Environnement virtuel
+venv/
+
+# Fichiers Python compilés
+*.pyc
+__pycache__/
+
+# IDE
+.idea/
+*.suo
+*.user
+
+# Base de données locale
+*.db
+db.sqlite3
+
+# Fichiers media / upload
+media/
+
+# Fichiers statiques collectés
+staticfiles/
+
+# Logs
+*.log
